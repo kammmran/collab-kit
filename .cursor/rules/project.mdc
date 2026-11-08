@@ -1,9 +1,0 @@
----
-description: Project-wide collaboration rules for AI agents (points to AGENTS.md)
-alwaysApply: true
----
-
-Follow every rule in @AGENTS.md at the repository root; it is the single source of truth, and
-reference material it links to in `docs/agents/` is there to be read when a task needs it.
-Cursor also reads AGENTS.md natively, so this rule only points there — a summary here would be
-loaded twice in every session.

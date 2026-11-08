@@ -37,12 +37,10 @@ adding a dependency), generated output, `AGENTS.md` and `docs/agents/` (skill on
 
 ## 1. Project overview <!-- AUTO -->
 
-- **What it is:** A reusable collaboration kit: policies, agent instructions, GitHub
-  templates, and checks for contributors and maintainers (see `README.md`).
-- **Repository:** `kammmran/collab-kit`; project-specific rules must be adapted when
-  copying the kit to another repository.
-- **Languages:** Markdown, YAML/JSON configuration, and JavaScript documentation tools.
-- **Runtime:** Node.js ≥ 22 and npm for checks (`package.json`); GitHub Actions for CI.
+- **What it is:** test (see `README.md`).
+- **Repository:** `kammmran/kamran-test-for-collab`.
+- **Languages:** python.
+- **Runtime:** Node.js >=22.
 
 ## 2. Repository map
 
@@ -53,18 +51,14 @@ agents must not edit without permission.
 ## 3. Setup, build, test <!-- AUTO -->
 
 ```bash
-npm ci --ignore-scripts --no-audit --no-fund   # once per checkout; needs the npm registry
-npm run check                                  # lint + local links + context budget + tests
-git diff --check                               # whitespace review
+npm ci   # once per checkout
+npm run check
+git diff --check
 ```
 
-Individual checks: `npm run lint`, `npm run check:links`, `npm run check:context`, `npm test`.
-They run offline after installation and are what the `documentation` CI job runs. This kit has no
-dev server, application build or type-check. `npm run setup` is the wizard an adopting project
-runs once; it is not part of the checks.
+**Definition of done for any change:** install ✔ · npm run check ✔ · agent context budget ✔ · manually checked the feature works (screenshot or output for UI/visual changes).
 
-**Definition of done:** install ✔ · lint ✔ · links ✔ · context budget ✔ · tests ✔ · result
-checked by hand (rendered Markdown, or command output for a script).
+_TODO(maintainer): confirm these commands match CI, and add anything CI runs that is missing_
 
 ## 4. Code conventions
 

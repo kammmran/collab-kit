@@ -23,7 +23,7 @@ students and curious beginners alike).
 
 Maintainers may edit or remove comments, close issues/PRs, and temporarily or permanently
 block anyone who breaks these rules. Report problems privately to the maintainer at
-**_maintainer contact email_**. Reports are kept confidential.
+**k.a.heydarov@gmail.com**. Reports are kept confidential.
 
 This code of conduct is adapted in spirit from the
 [Contributor Covenant](https://www.contributor-covenant.org/). If you prefer, replace this
